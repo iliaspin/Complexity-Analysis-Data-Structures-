@@ -28,6 +28,6 @@ print("Elapsed time (basic list method):", (end_1-start_1)*1000, "ms") #εκτύ
 #collections.deque method
 
 start_2 = time.perf_counter()
-simulate_queue_deque(n)
+simulate_queue_deque(n) #υλοποίηση της δεύτερης μεθόδου με κλήση της 2ης συνάρτησης
 end_2 = time.perf_counter()
 print("Elpsed time (collections.deque method):", (end_2-start_2)*1000, "ms")
